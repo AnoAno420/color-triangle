@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
 import { Menu, X, Phone, CheckCircle, ArrowRight, Instagram } from 'lucide-react';
+import { Analytics } from "@vercel/analytics/next"
 
 const App = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
     <div className="font-sans text-gray-800 bg-white">
+      <Analytics/>
       {/* 1. NAVBAR */}
       <nav className="fixed w-full bg-white/95 backdrop-blur-sm z-50 border-b border-gray-100">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
